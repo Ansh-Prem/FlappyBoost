@@ -1,0 +1,3 @@
+/mnt/c/Users/premh/Desktop/BOOST/FlappyBoost/build/CMakeFiles/FlappyBoost.dir
+/mnt/c/Users/premh/Desktop/BOOST/FlappyBoost/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/premh/Desktop/BOOST/FlappyBoost/build/CMakeFiles/rebuild_cache.dir
